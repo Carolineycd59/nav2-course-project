@@ -1,0 +1,38 @@
+frame_id: map
+home: HOME
+waypoints:
+  HOME:
+    x: -4.7
+    y: -3.1
+    yaw: 0.0
+    task: home
+  P1:
+    x: -4.6
+    y: 2.8
+    yaw: 0.0
+    task: temperature
+  P2:
+    x: -0.2
+    y: 3.25
+    yaw: -0.4
+    task: visual_check
+  P3:
+    x: 4.55
+    y: 2.8
+    yaw: 3.141592653589793
+    task: id_scan
+  P4:
+    x: 4.65
+    y: -2.9
+    yaw: 3.141592653589793
+    task: temperature
+  P5:
+    x: 0.5
+    y: -3.25
+    yaw: 1.57
+    task: wait
+  P6:
+    x: -3.6
+    y: -1.0
+    yaw: -1.57
+    task: visual_check

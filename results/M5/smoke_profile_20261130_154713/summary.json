@@ -1,0 +1,23 @@
+{
+  "profile_code": "SMOKE",
+  "started_at": 1796024836.4883795,
+  "finished_at": 1796024969.9612188,
+  "goal_count": 4,
+  "assigned_goal_count": 4,
+  "attempt_count": 4,
+  "success_count": 2,
+  "success_rate": 0.5,
+  "navigation_time_sec": 133.40891,
+  "task_time_sec": 133.472836,
+  "planned_route_length_m": 34.282821,
+  "replans": 0,
+  "recoveries": 0,
+  "recovery_events": 2,
+  "skipped": 2,
+  "aborted": false,
+  "returned_home": true,
+  "home_status": "SUCCEEDED",
+  "mission_status": "COMPLETED_WITH_SKIPS",
+  "student_metric_name": "route_chord_length_m",
+  "student_metric_value": 30.503
+}

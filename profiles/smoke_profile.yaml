@@ -1,0 +1,21 @@
+profile_code: SMOKE
+seed: 1
+waypoint_ids:
+- P6
+- P1
+- P3
+- P4
+planner_pair:
+- navfn_astar
+- theta_star
+controller_pair:
+- rpp
+- dwb
+keepout_mask: maps/keepout/keepout_06.yaml
+blocked_waypoint: P6
+timeout_sec: 45
+max_retries: 0
+required_metric: route_efficiency
+trace_target: planner_path
+optimization_objective: distance
+route_method: given
