@@ -64,8 +64,8 @@ set +u; source install/setup.bash; set -u
 MAP="$(pwd)/maps/course_map.yaml"
 # nav2_loopback_sim 只有在收到 /initialpose 后才发布 map->odom；
 # 若等 Nav2 生命周期启动后再发，costmap 会因缺少 TF 超时并中止 bringup。
-# 因此 launch 前先以 10 Hz 持续发布 HOME 位姿，覆盖整个启动窗口。
-ros2 topic pub -r 10 --times 300 /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
+# 以 2 Hz 发 20 次（约 10 秒）覆盖启动窗口，避免 300 条日志刷屏。
+ros2 topic pub -r 2 --times 20 /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
   "{header: {frame_id: map}, pose: {pose: {position: {x: -4.7, y: -3.1, z: 0.0}, orientation: {z: 0.0, w: 1.0}}}}" \
   >/tmp/njnu_initialpose.log 2>&1 &
 if [[ -n "$KEEPOUT" ]]; then
