@@ -1,0 +1,46 @@
+[INFO] [1796309414.805147301] [course_single_goal]: Publishing Initial Pose
+[INFO] [1796309417.072224599] [course_single_goal]: Nav2 is ready for use!
+[INFO] [1796309417.073288137] [course_single_goal]: Navigating to goal: 4.55 2.8...
+[INFO] [1796309417.177357032] [course_single_goal]: remaining=12.75 m
+[INFO] [1796309418.196106909] [course_single_goal]: remaining=12.45 m
+[INFO] [1796309419.214375391] [course_single_goal]: remaining=12.12 m
+[INFO] [1796309420.233445941] [course_single_goal]: remaining=11.79 m
+[INFO] [1796309421.253413838] [course_single_goal]: remaining=11.49 m
+[INFO] [1796309422.273924113] [course_single_goal]: remaining=11.17 m
+[INFO] [1796309423.295872030] [course_single_goal]: remaining=10.85 m
+[INFO] [1796309424.314163173] [course_single_goal]: remaining=10.52 m
+[INFO] [1796309425.334790174] [course_single_goal]: remaining=10.20 m
+[INFO] [1796309426.355237141] [course_single_goal]: remaining=9.90 m
+[INFO] [1796309427.376134453] [course_single_goal]: remaining=9.57 m
+[INFO] [1796309428.396231951] [course_single_goal]: remaining=9.25 m
+[INFO] [1796309429.415074385] [course_single_goal]: remaining=8.95 m
+[INFO] [1796309430.437368071] [course_single_goal]: remaining=8.62 m
+[INFO] [1796309431.457613801] [course_single_goal]: remaining=8.30 m
+[INFO] [1796309432.477599166] [course_single_goal]: remaining=7.95 m
+[INFO] [1796309433.498151256] [course_single_goal]: remaining=7.60 m
+[INFO] [1796309434.517931405] [course_single_goal]: remaining=7.22 m
+[INFO] [1796309435.539194645] [course_single_goal]: remaining=6.90 m
+[INFO] [1796309436.559143264] [course_single_goal]: remaining=6.60 m
+[INFO] [1796309437.580219379] [course_single_goal]: remaining=6.25 m
+[INFO] [1796309438.601450645] [course_single_goal]: remaining=5.95 m
+[INFO] [1796309439.619950614] [course_single_goal]: remaining=5.57 m
+[INFO] [1796309440.641373175] [course_single_goal]: remaining=5.25 m
+[INFO] [1796309441.665173265] [course_single_goal]: remaining=4.90 m
+[INFO] [1796309442.685780402] [course_single_goal]: remaining=4.57 m
+[INFO] [1796309443.706035797] [course_single_goal]: remaining=4.25 m
+[INFO] [1796309444.726967166] [course_single_goal]: remaining=3.80 m
+[INFO] [1796309445.746851733] [course_single_goal]: remaining=3.45 m
+[INFO] [1796309446.766907454] [course_single_goal]: remaining=3.12 m
+[INFO] [1796309447.785654418] [course_single_goal]: remaining=2.77 m
+[INFO] [1796309448.806196783] [course_single_goal]: remaining=2.45 m
+[INFO] [1796309449.824873689] [course_single_goal]: remaining=2.12 m
+[INFO] [1796309450.844082493] [course_single_goal]: remaining=1.80 m
+[INFO] [1796309451.865522121] [course_single_goal]: remaining=1.47 m
+[INFO] [1796309452.886696208] [course_single_goal]: remaining=1.15 m
+[INFO] [1796309453.904204044] [course_single_goal]: remaining=0.82 m
+[INFO] [1796309454.924504756] [course_single_goal]: remaining=0.47 m
+[INFO] [1796309455.948686566] [course_single_goal]: remaining=0.22 m
+[INFO] [1796309456.969624362] [course_single_goal]: remaining=0.18 m
+[INFO] [1796309457.989647404] [course_single_goal]: remaining=0.18 m
+[INFO] [1796309459.008482585] [course_single_goal]: remaining=0.18 m
+[INFO] [1796309459.464388921] [course_single_goal]: result=SUCCEEDED

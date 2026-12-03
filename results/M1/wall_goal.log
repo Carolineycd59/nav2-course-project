@@ -1,0 +1,22 @@
+[INFO] [1796309558.838546056] [course_single_goal]: Publishing Initial Pose
+[INFO] [1796309560.869934946] [course_single_goal]: Nav2 is ready for use!
+[INFO] [1796309560.871412178] [course_single_goal]: Navigating to goal: 0.0 0.0...
+[INFO] [1796309560.975539816] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309561.996068159] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309563.016516596] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309564.036939459] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309565.055356256] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309566.075136650] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309567.097092529] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309568.117346385] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309569.139479237] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309570.161089948] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309571.181240160] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309572.204963095] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309573.224841951] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309574.243360932] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309575.263210486] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309576.284022707] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309577.306088457] [course_single_goal]: remaining=0.00 m
+[INFO] [1796309577.458312405] [course_single_goal]: result=FAILED
+[ros2run]: Process exited with failure 1
