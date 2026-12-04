@@ -1,0 +1,23 @@
+{
+  "profile_code": "DEMO001",
+  "started_at": 1796357981.095943,
+  "finished_at": 1796358146.8857954,
+  "goal_count": 4,
+  "assigned_goal_count": 4,
+  "attempt_count": 6,
+  "success_count": 3,
+  "success_rate": 0.75,
+  "navigation_time_sec": 162.780105,
+  "task_time_sec": 165.789845,
+  "planned_route_length_m": 28.92578,
+  "replans": 2,
+  "recoveries": 2,
+  "recovery_events": 3,
+  "skipped": 1,
+  "aborted": false,
+  "returned_home": true,
+  "home_status": "SUCCEEDED",
+  "mission_status": "COMPLETED_WITH_SKIPS",
+  "student_metric_name": "route_chord_length_m",
+  "student_metric_value": 36.3086
+}
