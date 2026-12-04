@@ -1,0 +1,2 @@
+{"waypoint": "P1", "task": "temperature", "timestamp": 1796356261.766857, "status": "OK", "temperature_c": 23.98}
+{"waypoint": "P5", "task": "wait", "timestamp": 1796356297.5807288, "status": "OK", "wait_sec": 1.0}
