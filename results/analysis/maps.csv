@@ -1,0 +1,6 @@
+﻿group,cols,rows,free,obstacle,unknown,free_m2,unknown_pct,source
+DEMO001_slam_A,247,357,34646,3528,50005,86.615,56.709,results/M2/DEMO001_slam_A.pgm
+DEMO001_slam_B,273,269,27144,3400,42893,67.86,58.408,results/M2/DEMO001_slam_B.pgm
+DEMO001_slam_C,185,253,27356,3320,16129,68.39,34.46,results/M2/DEMO001_slam_C.pgm
+d15,239,163,27282,2849,8826,68.205,22.656,results/M2/paired_slam/d15/map.pgm
+d30,237,160,25289,2189,10442,63.2225,27.537,results/M2/paired_slam/d30/map.pgm
