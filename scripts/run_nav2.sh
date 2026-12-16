@@ -67,7 +67,7 @@ MAP="$(pwd)/maps/course_map.yaml"
 # 以 2 Hz 发 20 次（约 10 秒）覆盖启动窗口，避免 300 条日志刷屏。
 ros2 topic pub -r 2 --times 20 /initialpose geometry_msgs/msg/PoseWithCovarianceStamped \
   "{header: {frame_id: map}, pose: {pose: {position: {x: -4.7, y: -3.1, z: 0.0}, orientation: {z: 0.0, w: 1.0}}}}" \
-  >/tmp/njnu_initialpose.log 2>&1 &
+  >"${ROS_LOG_DIR:-/tmp}/njnu_initialpose_$$.log" 2>&1 &
 if [[ -n "$KEEPOUT" ]]; then
   MASK="$KEEPOUT"; [[ "$MASK" != /* ]] && MASK="$(pwd)/$MASK"
   exec ros2 launch njnu_nav2_course_project course_keepout.launch.py map:="$MAP" params_file:="$RUNTIME" keepout_mask:="$MASK" use_rviz:="$RVIZ" use_composition:=True

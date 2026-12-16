@@ -5,6 +5,11 @@ modify at least one function according to student_profile.yaml and document the
 before/after experiment. Do not change function signatures.
 """
 from __future__ import annotations
+
+import sys
+import os
+import json
+
 from .common import euclidean
 
 
@@ -55,18 +60,37 @@ def _two_opt(home, order):
 
 
 def personalize_route(home, points, objective='distance'):
-    """Nearest-neighbor + 2-opt route ordering.
+    """Route ordering with static-map cost (v2) and v1 fallback.
 
-    The same geometry is used for ``distance`` and ``time`` because the course
-    map has no speed-limit layer. Other objectives still receive a valid,
-    deterministic complete permutation; this keeps the function safe for
-    hidden profiles while avoiding hard-coded waypoint names.
+    v1 is nearest-neighbour + 2-opt on Euclidean chord length.  v2 adds a
+    static-map A* cost (path length for ``distance``; path length / v plus
+    turn time for ``time``).  If the map is not available or any required path
+    is infeasible, this function returns the v1 order and prints the reason;
+    a fallback result is never labelled as v2 in experiment logs.
     """
     points = list(points)
     if len(points) <= 2:
         return points
-    ordered = _nearest_neighbor(home, points)
-    return _two_opt(home, ordered)
+    v1_order = _two_opt(home, _nearest_neighbor(home, points))
+    if objective not in ('distance', 'time') or not os.environ.get('NJNU_ROUTE_MAP'):
+        print('[route_cost] v1: no route map or unsupported objective', file=sys.stderr)
+        return v1_order
+    try:
+        from . import route_cost
+        model = route_cost.build_cost_model(home, points, objective)
+    except (ImportError, RuntimeError, OSError, ValueError) as exc:
+        print(f"[route_cost] v2 unavailable, falling back to v1: {exc}", file=sys.stderr)
+        return v1_order
+    from . import bottleneck
+    risk = (os.getenv('NJNU_ROUTE_MODE') == 'bottleneck' and objective == 'time'
+            and len(points) <= bottleneck.MAX_EXACT)
+    method = bottleneck.optimize if risk else route_cost.optimize_with_model
+    order, info = method(model, points, v1_order)
+    print('[route_cost] ' + json.dumps(dict(
+        version='v3' if risk else 'v2', objective=objective, order=[p.name for p in order],
+        planning_time_sec=model.planning_time_sec, expanded=model.expanded_cells,
+        model=info)), file=sys.stderr)
+    return order
 
 
 def personalize_recovery(context):

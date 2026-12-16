@@ -1,0 +1,52 @@
+[INFO] [1797341354.986936331] [tf2_echo]: Waiting for transform map ->  base_link: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+At time 1797341355.935658528
+- Translation: [-4.700, -3.100, 0.010]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000  0.000  0.000 -4.700
+  0.000  1.000  0.000 -3.100
+  0.000  0.000  1.000  0.010
+  0.000  0.000  0.000  1.000
+At time 1797341356.935545393
+- Translation: [-4.700, -3.100, 0.010]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000  0.000  0.000 -4.700
+  0.000  1.000  0.000 -3.100
+  0.000  0.000  1.000  0.010
+  0.000  0.000  0.000  1.000
+At time 1797341357.935730706
+- Translation: [-4.700, -3.100, 0.010]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000  0.000  0.000 -4.700
+  0.000  1.000  0.000 -3.100
+  0.000  0.000  1.000  0.010
+  0.000  0.000  0.000  1.000
+At time 1797341358.935821641
+- Translation: [-4.700, -3.100, 0.010]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000  0.000  0.000 -4.700
+  0.000  1.000  0.000 -3.100
+  0.000  0.000  1.000  0.010
+  0.000  0.000  0.000  1.000
+At time 1797341359.935414584
+- Translation: [-4.700, -3.100, 0.010]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000  0.000  0.000 -4.700
+  0.000  1.000  0.000 -3.100
+  0.000  0.000  1.000  0.010
+  0.000  0.000  0.000  1.000
+[INFO] [1797341360.621237298] [rclcpp]: signal_handler(SIGINT/SIGTERM)

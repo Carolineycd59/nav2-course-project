@@ -1,0 +1,5 @@
+['/opt/ros/jazzy/lib/nav2_map_server/map_server', '--ros-args', '-p', 'use_sim_time:=false', '-p', 'yaml_filename:=/tmp/njnu_monday_1216/work/maps/course_map.yaml']
+['/opt/ros/jazzy/lib/nav2_amcl/amcl', '--ros-args', '-p', 'use_sim_time:=false', '-p', 'base_frame_id:=base_footprint', '-p', 'scan_topic:=/scan', '-p', 'min_particles:=500', '-p', 'max_particles:=2000', '-p', 'alpha1:=0.005', '-p', 'alpha2:=0.005', '-p', 'alpha3:=0.005', '-p', 'alpha4:=0.005']
+map_server active
+amcl active
+sent 872 scans at 1x, alpha1..4= 0.005 static offset 0.0 m
