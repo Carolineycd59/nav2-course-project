@@ -82,12 +82,18 @@ def personalize_route(home, points, objective='distance'):
         print(f"[route_cost] v2 unavailable, falling back to v1: {exc}", file=sys.stderr)
         return v1_order
     from . import bottleneck
-    risk = (os.getenv('NJNU_ROUTE_MODE') == 'bottleneck' and objective == 'time'
+    mode = os.getenv('NJNU_ROUTE_MODE')
+    risk = (mode in ('bottleneck', 'uncapped') and objective == 'time'
             and len(points) <= bottleneck.MAX_EXACT)
-    method = bottleneck.optimize if risk else route_cost.optimize_with_model
-    order, info = method(model, points, v1_order)
+    if risk:
+        version = 'uncapped' if mode == 'uncapped' else 'v3'
+        slack = None if mode == 'uncapped' else bottleneck.SLACK
+        order, info = bottleneck.optimize(model, points, v1_order, slack)
+    else:
+        version = 'v2'
+        order, info = route_cost.optimize_with_model(model, points, v1_order)
     print('[route_cost] ' + json.dumps(dict(
-        version='v3' if risk else 'v2', objective=objective, order=[p.name for p in order],
+        version=version, objective=objective, order=[p.name for p in order],
         planning_time_sec=model.planning_time_sec, expanded=model.expanded_cells,
         model=info)), file=sys.stderr)
     return order

@@ -1,0 +1,21 @@
+profile_code: TEST2456
+seed: 9100373657293167024
+waypoint_ids:
+- P2
+- P4
+- P5
+- P6
+planner_pair:
+- navfn_dijkstra
+- theta_star
+controller_pair:
+- dwb
+- rpp
+keepout_mask: maps/keepout/keepout_02.yaml
+blocked_waypoint: P2
+timeout_sec: 50
+max_retries: 2
+required_metric: task_completion
+trace_target: recovery_events
+optimization_objective: time
+route_method: student

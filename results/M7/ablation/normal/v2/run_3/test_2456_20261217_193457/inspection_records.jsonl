@@ -1,0 +1,4 @@
+{"waypoint": "P6", "task": "visual_check", "timestamp": 1797507313.1464336, "status": "OK", "anomaly_score": 0.333}
+{"waypoint": "P2", "task": "visual_check", "timestamp": 1797507339.9496915, "status": "OK", "anomaly_score": 0.655}
+{"waypoint": "P4", "task": "temperature", "timestamp": 1797507373.8733475, "status": "OK", "temperature_c": 25.81}
+{"waypoint": "P5", "task": "wait", "timestamp": 1797507390.9930356, "status": "OK", "wait_sec": 1.0}
