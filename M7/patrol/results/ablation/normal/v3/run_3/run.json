@@ -1,0 +1,66 @@
+{
+  "ros_domain_id": "86",
+  "scene": "normal",
+  "algo": "v3",
+  "rep": 3,
+  "nav": [
+    "bash",
+    "scripts/run_nav2.sh",
+    "--profile",
+    "profiles/test_2456.yaml",
+    "--planner",
+    "navfn_dijkstra",
+    "--controller",
+    "dwb",
+    "--no-rviz"
+  ],
+  "patrol": [
+    "bash",
+    "scripts/run_patrol.sh",
+    "profiles/test_2456.yaml",
+    "-p",
+    "route_method:=student",
+    "-p",
+    "recovery_policy:=baseline"
+  ],
+  "profile": {
+    "profile_code": "TEST2456",
+    "seed": 9100373657293167024,
+    "waypoint_ids": [
+      "P2",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "planner_pair": [
+      "navfn_dijkstra",
+      "theta_star"
+    ],
+    "controller_pair": [
+      "dwb",
+      "rpp"
+    ],
+    "keepout_mask": "maps/keepout/keepout_02.yaml",
+    "blocked_waypoint": "P2",
+    "timeout_sec": 50,
+    "max_retries": 2,
+    "required_metric": "task_completion",
+    "trace_target": "recovery_events",
+    "optimization_objective": "time",
+    "route_method": "student"
+  },
+  "map_for_optimizer": "./maps/course_map.yaml",
+  "mode": "bottleneck",
+  "sha256": {
+    "profiles/test_2456.yaml": "592d5d7ec3a6f5f1f394354408cc1d2066b2701eee3a361463079141eecf7c53",
+    "config/waypoint_catalog.yaml": "be1bb1e87a50cb4c5f0f5be083e2b3a5a96567f7018b32c7191ecd34826a72cb",
+    "maps/course_map.yaml": "f90032a7ada274dd0c865fda1b10f998c6f72b1827ff979c5e68c4e02db0c28a",
+    "maps/course_map.pgm": "0c7c0528d0e26b3c8163004da5154b1d4246c38498f50df6a117cd69e5e84c7a",
+    "src/njnu_nav2_course_project/njnu_nav2_course_project/student_extensions.py": "67bda54269aa01436501a6a09ed02524d9c23d2ccef220f9d6f3b88fb9eadc43",
+    "src/njnu_nav2_course_project/njnu_nav2_course_project/route_cost.py": "262fd4db6c3a3919b7aaabc523a63f1ce76e78f14e77bb9493de60e763d9a6b1",
+    "src/njnu_nav2_course_project/njnu_nav2_course_project/patrol_manager.py": "a40bf9c332d1f1e95c8902e8fa6ee4b63475ce551680628a893acb05681f2d0e",
+    "src/njnu_nav2_course_project/njnu_nav2_course_project/bottleneck.py": "98752b70a2568dd4ad9a6ded6bba27e5b444f099d87fba50722c467b911dbff9",
+    "maps/keepout/keepout_02.yaml": "ef9723c2307924e2dfcf0e04ff1c24099fa036d599d01c1ab1ff51dc483d286a",
+    "maps/keepout/keepout_02.pgm": "646f3dc8698e506022b8a6f893bdd14c80d5ada453e0b9b1f84195f1af189333"
+  }
+}

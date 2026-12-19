@@ -1,0 +1,26 @@
+[INFO] [1797435473.606059148] [map_server]:
+	map_server lifecycle node launched.
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797435473.606277807] [map_server]: Creating
+[INFO] [1797435473.778713173] [map_server]: Configuring
+[INFO] [1797435473.778843162] [map_io]: Loading yaml file: /tmp/njnu_monday_1216/work/maps/course_map.yaml
+[INFO] [1797435473.779247205] [map_io]: resolution: 0.05
+[INFO] [1797435473.779274014] [map_io]: origin[0]: -6
+[INFO] [1797435473.779282678] [map_io]: origin[1]: -4
+[INFO] [1797435473.779292755] [map_io]: origin[2]: 0
+[INFO] [1797435473.779301669] [map_io]: free_thresh: 0.196
+[INFO] [1797435473.779309433] [map_io]: occupied_thresh: 0.65
+[INFO] [1797435473.779318579] [map_io]: mode: trinary
+[INFO] [1797435473.779327394] [map_io]: negate: 0
+[INFO] [1797435473.779608876] [map_io]: Loading image_file: /tmp/njnu_monday_1216/work/maps/course_map.pgm
+[INFO] [1797435473.781124613] [map_io]: Read map /tmp/njnu_monday_1216/work/maps/course_map.pgm: 240 X 160 map @ 0.05 m/cell
+[INFO] [1797435473.792104163] [map_server]: Activating
+[INFO] [1797435473.792388521] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1797435563.129055545] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1797435563.129793582] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1797435563.129915961] [map_server]: Deactivating
+[INFO] [1797435563.129951411] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1797435563.140219219] [map_server]: Cleaning up
+[INFO] [1797435563.140310707] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1797435563.143025620] [map_server]: Destroying

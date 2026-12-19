@@ -1,0 +1,16 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.DS_Store
+datasets/slam_*/
+
+/REPORT.docx
+/REPORT.pdf
+/TEAM.md
+/AI_USE.md
+/VALIDATION_REPORT.json
+/docs/MILESTONES.md

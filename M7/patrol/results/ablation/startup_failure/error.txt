@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "./scripts/research/matrix.py", line 64, in run
+    if n.poll() is not None or time.monotonic()-start>70: raise RuntimeError('Nav2 readiness')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Nav2 readiness
