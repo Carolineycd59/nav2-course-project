@@ -1,0 +1,19 @@
+{
+  "case": "simple",
+  "steps": 300,
+  "dt": 0.1,
+  "seed": 0,
+  "obstacles": 49,
+  "first_steps": [
+    193
+  ],
+  "arrivals": 1,
+  "lengths": [
+    36.646447280556
+  ],
+  "min_center_to_static_boundary": [
+    0.3903368940501375
+  ],
+  "min_pair_center_distance": null,
+  "wall_seconds": 0.9450848690003113
+}

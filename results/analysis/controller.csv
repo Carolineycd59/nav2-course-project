@@ -1,0 +1,4 @@
+﻿label,n,success,nav_time_sec,nav_time_sec_sd,actual_distance_m,actual_distance_m_sd,planned_path_length_m,planned_path_length_m_sd,source
+dwb,3,3,40.966005,0.048628,12.204444,0.026598,12.75429,0.0,results/M4/controller_probe.csv
+rpp,3,3,40.115037,0.077016,12.218912,0.005281,12.75429,0.0,results/M4/controller_probe.csv
+rpp_lookahead_070,3,3,40.04779,0.101763,12.136132,0.005553,12.75429,0.0,results/M4/controller_probe.csv

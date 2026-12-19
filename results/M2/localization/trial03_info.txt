@@ -1,0 +1,19 @@
+
+Files:             trial03_0.mcap
+Bag size:          16.5 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          87.112520439s
+Start:             Dec 15 2026 21:34:13.334734000 (1797341653.334734000)
+End:               Dec 15 2026 21:35:40.447254439 (1797341740.447254439)
+Messages:          4596
+Topic information: Topic: /amcl_pose | Type: geometry_msgs/msg/PoseWithCovarianceStamped | Count: 127 | Serialization Format: cdr
+                   Topic: /ground_truth | Type: geometry_msgs/msg/PoseStamped | Count: 872 | Serialization Format: cdr
+                   Topic: /initialpose | Type: geometry_msgs/msg/PoseWithCovarianceStamped | Count: 10 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 872 | Serialization Format: cdr
+                   Topic: /particle_cloud | Type: nav2_msgs/msg/ParticleCloud | Count: 127 | Serialization Format: cdr
+                   Topic: /scan | Type: sensor_msgs/msg/LaserScan | Count: 872 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 1715 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+Service:           0
+Service information: 

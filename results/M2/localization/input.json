@@ -1,0 +1,13 @@
+{
+  "source": "trial03",
+  "frames": 872,
+  "unique_amcl": 127,
+  "init": [
+    -4.5,
+    -3.1,
+    0.05
+  ],
+  "files": {
+    "trial03_0.mcap": "c3d0e0de9c0a641cf0a794d21072d478bee69dc9994f9672be3d64bb1608c252"
+  }
+}

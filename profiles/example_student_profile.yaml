@@ -1,0 +1,21 @@
+profile_code: DEMO001
+seed: 9100373657293167024
+waypoint_ids:
+- P1
+- P5
+- P6
+- P4
+planner_pair:
+- navfn_dijkstra
+- theta_star
+controller_pair:
+- dwb
+- rpp
+keepout_mask: maps/keepout/keepout_01.yaml
+blocked_waypoint: P1
+timeout_sec: 50
+max_retries: 2
+required_metric: task_completion
+trace_target: recovery_events
+optimization_objective: time
+route_method: student

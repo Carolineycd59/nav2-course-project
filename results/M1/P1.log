@@ -1,0 +1,26 @@
+[INFO] [1796309276.697635145] [course_single_goal]: Publishing Initial Pose
+[INFO] [1796309279.217322173] [course_single_goal]: Nav2 is ready for use!
+[INFO] [1796309279.218583316] [course_single_goal]: Navigating to goal: -4.6 2.8...
+[INFO] [1796309279.322383784] [course_single_goal]: remaining=6.16 m
+[INFO] [1796309280.344167122] [course_single_goal]: remaining=6.10 m
+[INFO] [1796309281.365328380] [course_single_goal]: remaining=5.80 m
+[INFO] [1796309282.385057066] [course_single_goal]: remaining=5.50 m
+[INFO] [1796309283.405421352] [course_single_goal]: remaining=5.17 m
+[INFO] [1796309284.428080327] [course_single_goal]: remaining=4.86 m
+[INFO] [1796309285.447144962] [course_single_goal]: remaining=4.52 m
+[INFO] [1796309286.471050699] [course_single_goal]: remaining=4.20 m
+[INFO] [1796309287.493413370] [course_single_goal]: remaining=3.87 m
+[INFO] [1796309288.514097365] [course_single_goal]: remaining=3.54 m
+[INFO] [1796309289.535586542] [course_single_goal]: remaining=3.20 m
+[INFO] [1796309290.557951916] [course_single_goal]: remaining=2.88 m
+[INFO] [1796309291.581093148] [course_single_goal]: remaining=2.55 m
+[INFO] [1796309292.600237209] [course_single_goal]: remaining=2.24 m
+[INFO] [1796309293.620468496] [course_single_goal]: remaining=1.90 m
+[INFO] [1796309294.642766160] [course_single_goal]: remaining=1.55 m
+[INFO] [1796309295.662836977] [course_single_goal]: remaining=1.22 m
+[INFO] [1796309296.683174700] [course_single_goal]: remaining=0.92 m
+[INFO] [1796309297.702517649] [course_single_goal]: remaining=0.60 m
+[INFO] [1796309298.721549382] [course_single_goal]: remaining=0.30 m
+[INFO] [1796309299.743239936] [course_single_goal]: remaining=0.17 m
+[INFO] [1796309300.768020993] [course_single_goal]: remaining=0.18 m
+[INFO] [1796309301.604302432] [course_single_goal]: result=SUCCEEDED

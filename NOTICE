@@ -1,0 +1,4 @@
+ROS 2 patrol and navigation experiments
+
+The Nav2 scaffold, course map and configuration are adapted from the NJNU Nav2 Course Project under Apache-2.0. Local modifications include route cost estimation, bounded and unbounded route selection, and experiment runners. Third-party ROS 2 packages are runtime dependencies.
+NavRL quick demos and checkpoint are from Zhefan Xu et al. See extensions/navrl/LICENSE and extensions/navrl/README.md.

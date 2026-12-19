@@ -1,0 +1,886 @@
+/tmp/njnu_nav2_navfn_dijkstra_dwb_24427_params.yaml
+Effective configuration: planner=navfn_dijkstra controller=dwb profile=profiles/example_student_profile.yaml keepout=maps/keepout/keepout_01.yaml rviz=False
+[INFO] [launch]: All log files can be found below /tmp/njnu_monday_1216/robust/results/M7/matrix/keepout/v3/run_1/ros/2026-12-16-23-37-05-901240-host-24427
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [map_server-1]: process started with pid [24598]
+[INFO] [costmap_filter_info_server-2]: process started with pid [24599]
+[INFO] [lifecycle_manager-3]: process started with pid [24602]
+[INFO] [robot_state_publisher-4]: process started with pid [24603]
+[INFO] [map_server-5]: process started with pid [24606]
+[INFO] [lifecycle_manager-6]: process started with pid [24607]
+[INFO] [loopback_simulator-7]: process started with pid [24619]
+[INFO] [component_container_isolated-8]: process started with pid [24623]
+[costmap_filter_info_server-2] [INFO] [1797435427.536132310] [costmap_filter_info_server]: This is costmap filter info publisher
+[lifecycle_manager-6] [INFO] [1797435427.622762403] [lifecycle_manager_map_server]: Creating
+[lifecycle_manager-6] [INFO] [1797435427.630791204] [lifecycle_manager_map_server]: Creating and initializing lifecycle service clients
+[robot_state_publisher-4] [INFO] [1797435427.654257803] [robot_state_publisher]: Robot initialized
+[lifecycle_manager-3] [INFO] [1797435427.694310605] [lifecycle_manager_keepout]: Creating
+[lifecycle_manager-3] [INFO] [1797435427.708613790] [lifecycle_manager_keepout]: Creating and initializing lifecycle service clients
+[costmap_filter_info_server-2] [INFO] [1797435427.740796876] [keepout_costmap_filter_info_server]:
+[costmap_filter_info_server-2] 	keepout_costmap_filter_info_server lifecycle node launched.
+[costmap_filter_info_server-2] 	Waiting on external lifecycle transitions to activate
+[costmap_filter_info_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-3] [INFO] [1797435427.803537958] [lifecycle_manager_keepout]: Starting managed nodes bringup...
+[lifecycle_manager-3] [INFO] [1797435427.803617748] [lifecycle_manager_keepout]: Configuring keepout_filter_mask_server
+[map_server-1] [INFO] [1797435427.804949609] [keepout_filter_mask_server]:
+[map_server-1] 	keepout_filter_mask_server lifecycle node launched.
+[map_server-1] 	Waiting on external lifecycle transitions to activate
+[map_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-1] [INFO] [1797435427.805113183] [keepout_filter_mask_server]: Creating
+[map_server-1] [INFO] [1797435427.805668042] [keepout_filter_mask_server]: Configuring
+[map_server-1] [INFO] [1797435427.805748271] [map_io]: Loading yaml file: /tmp/njnu_monday_1216/robust/maps/keepout/keepout_01.yaml
+[map_server-1] [INFO] [1797435427.806159338] [map_io]: resolution: 0.05
+[map_server-1] [INFO] [1797435427.806175834] [map_io]: origin[0]: -6
+[map_server-1] [INFO] [1797435427.806182012] [map_io]: origin[1]: -4
+[map_server-1] [INFO] [1797435427.806188925] [map_io]: origin[2]: 0
+[map_server-1] [INFO] [1797435427.806194991] [map_io]: free_thresh: 0.196
+[map_server-1] [INFO] [1797435427.806200867] [map_io]: occupied_thresh: 0.65
+[map_server-1] [INFO] [1797435427.806208250] [map_io]: mode: trinary
+[map_server-1] [INFO] [1797435427.806214562] [map_io]: negate: 0
+[map_server-1] [INFO] [1797435427.806510322] [map_io]: Loading image_file: /tmp/njnu_monday_1216/robust/maps/keepout/keepout_01.pgm
+[map_server-1] [INFO] [1797435427.808068829] [map_io]: Read map /tmp/njnu_monday_1216/robust/maps/keepout/keepout_01.pgm: 240 X 160 map @ 0.05 m/cell
+[lifecycle_manager-3] [INFO] [1797435427.820959459] [lifecycle_manager_keepout]: Configuring keepout_costmap_filter_info_server
+[lifecycle_manager-6] [INFO] [1797435427.825185166] [lifecycle_manager_map_server]: Starting managed nodes bringup...
+[lifecycle_manager-6] [INFO] [1797435427.825256111] [lifecycle_manager_map_server]: Configuring map_server
+[map_server-5] [INFO] [1797435427.827881558] [map_server]:
+[map_server-5] 	map_server lifecycle node launched.
+[map_server-5] 	Waiting on external lifecycle transitions to activate
+[map_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-5] [INFO] [1797435427.828074750] [map_server]: Creating
+[map_server-5] [INFO] [1797435427.828641397] [map_server]: Configuring
+[map_server-5] [INFO] [1797435427.828720167] [map_io]: Loading yaml file: /tmp/njnu_monday_1216/robust/maps/course_map.yaml
+[map_server-5] [INFO] [1797435427.829052799] [map_io]: resolution: 0.05
+[map_server-5] [INFO] [1797435427.829064515] [map_io]: origin[0]: -6
+[map_server-5] [INFO] [1797435427.829068535] [map_io]: origin[1]: -4
+[map_server-5] [INFO] [1797435427.829074396] [map_io]: origin[2]: 0
+[map_server-5] [INFO] [1797435427.829078809] [map_io]: free_thresh: 0.196
+[map_server-5] [INFO] [1797435427.829082777] [map_io]: occupied_thresh: 0.65
+[map_server-5] [INFO] [1797435427.829088841] [map_io]: mode: trinary
+[map_server-5] [INFO] [1797435427.829093976] [map_io]: negate: 0
+[map_server-5] [INFO] [1797435427.829326002] [map_io]: Loading image_file: /tmp/njnu_monday_1216/robust/maps/course_map.pgm
+[map_server-5] [INFO] [1797435427.830720503] [map_io]: Read map /tmp/njnu_monday_1216/robust/maps/course_map.pgm: 240 X 160 map @ 0.05 m/cell
+[lifecycle_manager-6] [INFO] [1797435427.850010836] [lifecycle_manager_map_server]: Activating map_server
+[map_server-5] [INFO] [1797435427.851828496] [map_server]: Activating
+[map_server-5] [INFO] [1797435427.852131662] [map_server]: Creating bond (map_server) to lifecycle manager.
+[costmap_filter_info_server-2] [INFO] [1797435427.930316403] [keepout_costmap_filter_info_server]: Configuring
+[lifecycle_manager-3] [INFO] [1797435427.947431812] [lifecycle_manager_keepout]: Activating keepout_filter_mask_server
+[map_server-1] [INFO] [1797435427.947898833] [keepout_filter_mask_server]: Activating
+[map_server-1] [INFO] [1797435427.948292542] [keepout_filter_mask_server]: Creating bond (keepout_filter_mask_server) to lifecycle manager.
+[lifecycle_manager-6] [INFO] [1797435427.963799419] [lifecycle_manager_map_server]: Server map_server connected with bond.
+[lifecycle_manager-6] [INFO] [1797435427.963879742] [lifecycle_manager_map_server]: Managed nodes are active
+[lifecycle_manager-6] [INFO] [1797435427.963902533] [lifecycle_manager_map_server]: Creating bond timer...
+[lifecycle_manager-3] [INFO] [1797435428.063986687] [lifecycle_manager_keepout]: Server keepout_filter_mask_server connected with bond.
+[lifecycle_manager-3] [INFO] [1797435428.064070320] [lifecycle_manager_keepout]: Activating keepout_costmap_filter_info_server
+[costmap_filter_info_server-2] [INFO] [1797435428.064472404] [keepout_costmap_filter_info_server]: Activating
+[costmap_filter_info_server-2] [INFO] [1797435428.064636729] [keepout_costmap_filter_info_server]: Creating bond (keepout_costmap_filter_info_server) to lifecycle manager.
+[lifecycle_manager-3] [INFO] [1797435428.175408832] [lifecycle_manager_keepout]: Server keepout_costmap_filter_info_server connected with bond.
+[lifecycle_manager-3] [INFO] [1797435428.175490491] [lifecycle_manager_keepout]: Managed nodes are active
+[lifecycle_manager-3] [INFO] [1797435428.175512599] [lifecycle_manager_keepout]: Creating bond timer...
+[map_server-5] [INFO] [1797435429.074342924] [map_server]: Handling GetMap request
+[loopback_simulator-7] [INFO] [1797435429.107947370] [loopback_simulator]: Laser scan will be populated using map data
+[loopback_simulator-7] [INFO] [1797435429.108689091] [loopback_simulator]: Loopback simulator initialized
+[loopback_simulator-7] [INFO] [1797435429.109980606] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435429.607945268] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435430.108158378] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435430.607952441] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435430.916470994] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libcontroller_server_core.so
+[component_container_isolated-8] [INFO] [1797435430.941329597] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[component_container_isolated-8] [INFO] [1797435430.941419040] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[component_container_isolated-8] [INFO] [1797435430.994730958] [controller_server]:
+[component_container_isolated-8] 	controller_server lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-8] [INFO] [1797435431.002131109] [controller_server]: Creating controller server
+[component_container_isolated-8] [INFO] [1797435431.043257279] [local_costmap.local_costmap]:
+[component_container_isolated-8] 	local_costmap lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-8] [INFO] [1797435431.044235370] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.052910494] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libsmoother_server_core.so
+[component_container_isolated-8] [INFO] [1797435431.057259799] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_isolated-8] [INFO] [1797435431.057339722] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_isolated-8] [INFO] [1797435431.097931711] [smoother_server]:
+[component_container_isolated-8] 	smoother_server lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-8] [INFO] [1797435431.101699427] [smoother_server]: Creating smoother server
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.107540222] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libplanner_server_core.so
+[loopback_simulator-7] [INFO] [1797435431.108648435] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435431.109432371] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_isolated-8] [INFO] [1797435431.109498073] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_isolated-8] [INFO] [1797435431.138266493] [planner_server]:
+[component_container_isolated-8] 	planner_server lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-8] [INFO] [1797435431.140185742] [planner_server]: Creating
+[component_container_isolated-8] [INFO] [1797435431.187712513] [global_costmap.global_costmap]:
+[component_container_isolated-8] 	global_costmap lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-8] [INFO] [1797435431.188362282] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.193938760] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libroute_server_core.so
+[component_container_isolated-8] [INFO] [1797435431.198886956] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_route::RouteServer>
+[component_container_isolated-8] [INFO] [1797435431.198958119] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_route::RouteServer>
+[component_container_isolated-8] [INFO] [1797435431.227825379] [route_server]:
+[component_container_isolated-8] 	route_server lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/route_server' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.234497268] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libbehavior_server_core.so
+[component_container_isolated-8] [INFO] [1797435431.238049888] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_isolated-8] [INFO] [1797435431.238124009] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_isolated-8] [INFO] [1797435431.266802817] [behavior_server]:
+[component_container_isolated-8] 	behavior_server lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.281825342] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libbt_navigator_core.so
+[component_container_isolated-8] [INFO] [1797435431.288174278] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_isolated-8] [INFO] [1797435431.288242950] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_isolated-8] [INFO] [1797435431.323819257] [bt_navigator]:
+[component_container_isolated-8] 	bt_navigator lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-8] [INFO] [1797435431.325626123] [bt_navigator]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.331929102] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libwaypoint_follower_core.so
+[component_container_isolated-8] [INFO] [1797435431.333816389] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_isolated-8] [INFO] [1797435431.333869682] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_isolated-8] [INFO] [1797435431.369445836] [waypoint_follower]:
+[component_container_isolated-8] 	waypoint_follower lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-8] [INFO] [1797435431.370042155] [waypoint_follower]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.394596197] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libvelocity_smoother_core.so
+[component_container_isolated-8] [INFO] [1797435431.396422392] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_isolated-8] [INFO] [1797435431.396501578] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_isolated-8] [INFO] [1797435431.451278497] [velocity_smoother]:
+[component_container_isolated-8] 	velocity_smoother lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.464587217] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libcollision_monitor_core.so
+[component_container_isolated-8] [INFO] [1797435431.470630503] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_collision_monitor::CollisionMonitor>
+[component_container_isolated-8] [INFO] [1797435431.470706721] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_collision_monitor::CollisionMonitor>
+[component_container_isolated-8] [INFO] [1797435431.532687483] [collision_monitor]:
+[component_container_isolated-8] 	collision_monitor lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/collision_monitor' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.543972193] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libopennav_docking_core.so
+[component_container_isolated-8] [INFO] [1797435431.548753359] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<opennav_docking::DockingServer>
+[component_container_isolated-8] [INFO] [1797435431.548826478] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<opennav_docking::DockingServer>
+[loopback_simulator-7] [INFO] [1797435431.619880541] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435431.643786455] [docking_server]:
+[component_container_isolated-8] 	docking_server lifecycle node launched.
+[component_container_isolated-8] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-8] [INFO] [1797435431.643873661] [docking_server]: Creating docking_server
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/docking_server' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.665020860] [nav2_container]: Load Library: /opt/ros/jazzy/lib/libnav2_lifecycle_manager_core.so
+[component_container_isolated-8] [INFO] [1797435431.668596983] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-8] [INFO] [1797435431.668679865] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-8] [INFO] [1797435431.728460031] [lifecycle_manager_navigation]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+[component_container_isolated-8] [INFO] [1797435431.748233867] [lifecycle_manager_navigation]: Creating and initializing lifecycle service clients
+[component_container_isolated-8] [INFO] [1797435431.827721244] [lifecycle_manager_navigation]: Starting managed nodes bringup...
+[component_container_isolated-8] [INFO] [1797435431.827802068] [lifecycle_manager_navigation]: Configuring controller_server
+[component_container_isolated-8] [INFO] [1797435431.828217327] [controller_server]: Configuring controller interface
+[component_container_isolated-8] [INFO] [1797435431.828266538] [controller_server]: getting progress checker plugins..
+[component_container_isolated-8] [INFO] [1797435431.828705643] [controller_server]: getting goal checker plugins..
+[component_container_isolated-8] [INFO] [1797435431.829004040] [controller_server]: Controller frequency set to 15.0000Hz
+[component_container_isolated-8] [INFO] [1797435431.829080812] [local_costmap.local_costmap]: Configuring
+[component_container_isolated-8] [INFO] [1797435431.863753027] [local_costmap.local_costmap]: Using plugin "static_layer"
+[component_container_isolated-8] [INFO] [1797435431.871586491] [local_costmap.local_costmap]: Subscribing to the map topic (/map) with transient local durability
+[component_container_isolated-8] [INFO] [1797435431.878092061] [local_costmap.local_costmap]: Initialized plugin "static_layer"
+[component_container_isolated-8] [INFO] [1797435431.878151523] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[component_container_isolated-8] [INFO] [1797435431.883120270] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[component_container_isolated-8] [INFO] [1797435431.883178189] [local_costmap.local_costmap]: Using costmap filter "keepout_filter"
+[component_container_isolated-8] [INFO] [1797435431.891757569] [local_costmap.local_costmap]: Initialized costmap filter "keepout_filter"
+[component_container_isolated-8] [INFO] [1797435431.969250069] [local_costmap.local_costmap]: StaticLayer: Resizing static layer to 240 X 160 at 0.050000 m/pix
+[component_container_isolated-8] [INFO] [1797435431.969825139] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[component_container_isolated-8] [INFO] [1797435431.971166841] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[component_container_isolated-8] [INFO] [1797435431.972857347] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[component_container_isolated-8] [INFO] [1797435431.976065875] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[component_container_isolated-8] [INFO] [1797435431.981557672] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[component_container_isolated-8] [INFO] [1797435431.986480699] [controller_server]: Setting transform_tolerance to 0.200000
+[component_container_isolated-8] [INFO] [1797435432.023233757] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[component_container_isolated-8] [INFO] [1797435432.024870698] [controller_server]: Critic plugin initialized
+[component_container_isolated-8] [INFO] [1797435432.025194266] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[component_container_isolated-8] [INFO] [1797435432.026308214] [controller_server]: Critic plugin initialized
+[component_container_isolated-8] [INFO] [1797435432.026645244] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[component_container_isolated-8] [INFO] [1797435432.027668289] [controller_server]: Critic plugin initialized
+[component_container_isolated-8] [INFO] [1797435432.028137234] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[component_container_isolated-8] [INFO] [1797435432.028975704] [controller_server]: Critic plugin initialized
+[component_container_isolated-8] [INFO] [1797435432.029234648] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[component_container_isolated-8] [INFO] [1797435432.030275789] [controller_server]: Critic plugin initialized
+[component_container_isolated-8] [INFO] [1797435432.030578968] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[component_container_isolated-8] [INFO] [1797435432.031093917] [controller_server]: Critic plugin initialized
+[component_container_isolated-8] [INFO] [1797435432.031349836] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[component_container_isolated-8] [INFO] [1797435432.032389417] [controller_server]: Critic plugin initialized
+[component_container_isolated-8] [INFO] [1797435432.032452612] [controller_server]: Controller Server has FollowPath  controllers available.
+[component_container_isolated-8] [INFO] [1797435432.063428559] [lifecycle_manager_navigation]: Configuring smoother_server
+[component_container_isolated-8] [INFO] [1797435432.063881154] [smoother_server]: Configuring smoother server
+[component_container_isolated-8] [INFO] [1797435432.088726687] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[component_container_isolated-8] [INFO] [1797435432.091493584] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[component_container_isolated-8] [INFO] [1797435432.105388703] [lifecycle_manager_navigation]: Configuring planner_server
+[component_container_isolated-8] [INFO] [1797435432.105630546] [planner_server]: Configuring
+[component_container_isolated-8] [INFO] [1797435432.105690306] [global_costmap.global_costmap]: Configuring
+[loopback_simulator-7] [INFO] [1797435432.109856660] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435432.119524759] [global_costmap.global_costmap]: Using plugin "static_layer"
+[component_container_isolated-8] [INFO] [1797435432.121252424] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[component_container_isolated-8] [INFO] [1797435432.122554096] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[component_container_isolated-8] [INFO] [1797435432.122675830] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[component_container_isolated-8] [INFO] [1797435432.124249838] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[component_container_isolated-8] [INFO] [1797435432.124314713] [global_costmap.global_costmap]: Using costmap filter "keepout_filter"
+[component_container_isolated-8] [INFO] [1797435432.128051018] [global_costmap.global_costmap]: Initialized costmap filter "keepout_filter"
+[component_container_isolated-8] [INFO] [1797435432.204305087] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 240 X 160 at 0.050000 m/pix
+[component_container_isolated-8] [INFO] [1797435432.206760202] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[component_container_isolated-8] [INFO] [1797435432.206840752] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[component_container_isolated-8] [INFO] [1797435432.212054671] [planner_server]: Planner Server has GridBased  planners available.
+[component_container_isolated-8] [INFO] [1797435432.249670374] [lifecycle_manager_navigation]: Configuring route_server
+[component_container_isolated-8] [INFO] [1797435432.250984832] [route_server]: Configuring
+[component_container_isolated-8] [INFO] [1797435432.369086409] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[component_container_isolated-8] [INFO] [1797435432.369153801] [route_server]: Configuring geojson graph file loader
+[component_container_isolated-8] [INFO] [1797435432.369169313] [route_server]: No graph file provided to load yet.
+[component_container_isolated-8] [INFO] [1797435432.378247512] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[component_container_isolated-8] [INFO] [1797435432.378438093] [route_server]: Configuring distance scorer.
+[component_container_isolated-8] [INFO] [1797435432.380652021] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[component_container_isolated-8] [INFO] [1797435432.380729215] [route_server]: Configuring costmap scorer.
+[component_container_isolated-8] [INFO] [1797435432.392554606] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[component_container_isolated-8] [INFO] [1797435432.392632025] [route_server]: Configuring Adjust speed limit operation.
+[component_container_isolated-8] [INFO] [1797435432.395396042] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[component_container_isolated-8] [INFO] [1797435432.395456856] [route_server]: Configuring Rerouting service operation.
+[component_container_isolated-8] [INFO] [1797435432.399955516] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[component_container_isolated-8] [INFO] [1797435432.400889020] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[component_container_isolated-8] [INFO] [1797435432.410011215] [lifecycle_manager_navigation]: Configuring behavior_server
+[component_container_isolated-8] [INFO] [1797435432.410392389] [behavior_server]: Configuring
+[component_container_isolated-8] [INFO] [1797435432.416490240] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[component_container_isolated-8] [INFO] [1797435432.419117529] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[component_container_isolated-8] [INFO] [1797435432.421033132] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[component_container_isolated-8] [INFO] [1797435432.422636483] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[component_container_isolated-8] [INFO] [1797435432.425400792] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[component_container_isolated-8] [INFO] [1797435432.435430171] [behavior_server]: Configuring spin
+[component_container_isolated-8] [INFO] [1797435432.468290628] [behavior_server]: Configuring backup
+[component_container_isolated-8] [INFO] [1797435432.504864822] [behavior_server]: Configuring drive_on_heading
+[component_container_isolated-8] [INFO] [1797435432.530874345] [behavior_server]: Configuring assisted_teleop
+[component_container_isolated-8] [INFO] [1797435432.587382178] [behavior_server]: Configuring wait
+[loopback_simulator-7] [INFO] [1797435432.615022525] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435432.625015278] [lifecycle_manager_navigation]: Configuring velocity_smoother
+[component_container_isolated-8] [INFO] [1797435432.625335141] [velocity_smoother]: Configuring velocity smoother
+[component_container_isolated-8] [INFO] [1797435432.646001970] [lifecycle_manager_navigation]: Configuring collision_monitor
+[component_container_isolated-8] [INFO] [1797435432.646440882] [collision_monitor]: Configuring
+[component_container_isolated-8] [INFO] [1797435432.662477470] [collision_monitor]: [scan]: Creating Scan
+[component_container_isolated-8] [INFO] [1797435432.667923406] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[component_container_isolated-8] [INFO] [1797435432.668690086] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[component_container_isolated-8] [INFO] [1797435432.677274233] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[component_container_isolated-8] [INFO] [1797435432.698524001] [lifecycle_manager_navigation]: Configuring bt_navigator
+[component_container_isolated-8] [INFO] [1797435432.698821530] [bt_navigator]: Configuring
+[component_container_isolated-8] [INFO] [1797435432.709309546] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[component_container_isolated-8] [INFO] [1797435432.910748508] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[component_container_isolated-8] [INFO] [1797435432.984432777] [lifecycle_manager_navigation]: Configuring waypoint_follower
+[component_container_isolated-8] [INFO] [1797435432.985856212] [waypoint_follower]: Configuring
+[component_container_isolated-8] [INFO] [1797435433.024357414] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[component_container_isolated-8] [INFO] [1797435433.025417851] [waypoint_follower]: Waypoint pause duration is set to zero, disabling task executor plugin.
+[component_container_isolated-8] [INFO] [1797435433.025923941] [lifecycle_manager_navigation]: Configuring docking_server
+[component_container_isolated-8] [INFO] [1797435433.026107655] [docking_server]: Configuring docking_server
+[component_container_isolated-8] [INFO] [1797435433.026203697] [docking_server]: Controller frequency set to 20.0000Hz
+[component_container_isolated-8] [INFO] [1797435433.091055705] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[component_container_isolated-8] [WARN] [1797435433.106299267] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[component_container_isolated-8] [INFO] [1797435433.106486068] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[loopback_simulator-7] [INFO] [1797435433.108738209] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435433.110402790] [lifecycle_manager_navigation]: Activating controller_server
+[component_container_isolated-8] [INFO] [1797435433.110740294] [controller_server]: Activating
+[component_container_isolated-8] [INFO] [1797435433.110823687] [local_costmap.local_costmap]: Activating
+[component_container_isolated-8] [INFO] [1797435433.110846617] [local_costmap.local_costmap]: Checking transform
+[component_container_isolated-8] [INFO] [1797435433.111084986] [local_costmap.local_costmap]: start
+[component_container_isolated-8] [INFO] [1797435433.111126587] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435433.124199394] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435433.124256466] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435433.138840137] [local_costmap.local_costmap]: KeepoutFilter: Received filter mask from /keepout_filter_mask topic.
+[component_container_isolated-8] [INFO] [1797435433.365468139] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435433.481758149] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[component_container_isolated-8] [INFO] [1797435433.481829340] [lifecycle_manager_navigation]: Activating smoother_server
+[component_container_isolated-8] [INFO] [1797435433.482352401] [smoother_server]: Activating
+[component_container_isolated-8] [INFO] [1797435433.482464535] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435433.593089510] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[component_container_isolated-8] [INFO] [1797435433.593155795] [lifecycle_manager_navigation]: Activating planner_server
+[component_container_isolated-8] [INFO] [1797435433.593644948] [planner_server]: Activating
+[component_container_isolated-8] [INFO] [1797435433.593695249] [global_costmap.global_costmap]: Activating
+[component_container_isolated-8] [INFO] [1797435433.593702467] [global_costmap.global_costmap]: Checking transform
+[component_container_isolated-8] [INFO] [1797435433.593824409] [global_costmap.global_costmap]: start
+[component_container_isolated-8] [INFO] [1797435433.593837513] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435433.605592047] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435433.605650697] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[loopback_simulator-7] [INFO] [1797435433.607996450] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435433.618308276] [global_costmap.global_costmap]: KeepoutFilter: Received filter mask from /keepout_filter_mask topic.
+[loopback_simulator-7] [INFO] [1797435434.108309066] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435434.608420362] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435434.645839453] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[component_container_isolated-8] [INFO] [1797435434.649000438] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435434.760813706] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[component_container_isolated-8] [INFO] [1797435434.760884661] [lifecycle_manager_navigation]: Activating route_server
+[component_container_isolated-8] [INFO] [1797435434.761620955] [route_server]: Activating
+[component_container_isolated-8] [INFO] [1797435434.761918898] [route_server]: Creating bond (route_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435434.876972437] [lifecycle_manager_navigation]: Server route_server connected with bond.
+[component_container_isolated-8] [INFO] [1797435434.877031913] [lifecycle_manager_navigation]: Activating behavior_server
+[component_container_isolated-8] [INFO] [1797435434.877722625] [behavior_server]: Activating
+[component_container_isolated-8] [INFO] [1797435434.877769580] [behavior_server]: Activating spin
+[component_container_isolated-8] [INFO] [1797435434.877814306] [behavior_server]: Activating backup
+[component_container_isolated-8] [INFO] [1797435434.877836101] [behavior_server]: Activating drive_on_heading
+[component_container_isolated-8] [INFO] [1797435434.877855351] [behavior_server]: Activating assisted_teleop
+[component_container_isolated-8] [INFO] [1797435434.877875525] [behavior_server]: Activating wait
+[component_container_isolated-8] [INFO] [1797435434.877900962] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435434.990129156] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[component_container_isolated-8] [INFO] [1797435434.990207689] [lifecycle_manager_navigation]: Activating velocity_smoother
+[component_container_isolated-8] [INFO] [1797435434.991435730] [velocity_smoother]: Activating
+[component_container_isolated-8] [INFO] [1797435434.991538076] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435435.103754414] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[component_container_isolated-8] [INFO] [1797435435.103810967] [lifecycle_manager_navigation]: Activating collision_monitor
+[component_container_isolated-8] [INFO] [1797435435.104256124] [collision_monitor]: Activating
+[component_container_isolated-8] [INFO] [1797435435.104314111] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[loopback_simulator-7] [INFO] [1797435435.108446675] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435435.218933838] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[component_container_isolated-8] [INFO] [1797435435.219011723] [lifecycle_manager_navigation]: Activating bt_navigator
+[component_container_isolated-8] [INFO] [1797435435.219619217] [bt_navigator]: Activating
+[component_container_isolated-8] [INFO] [1797435435.488158784] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435435.606935306] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[component_container_isolated-8] [INFO] [1797435435.607034785] [lifecycle_manager_navigation]: Activating waypoint_follower
+[component_container_isolated-8] [INFO] [1797435435.607745301] [waypoint_follower]: Activating
+[component_container_isolated-8] [INFO] [1797435435.607849551] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[loopback_simulator-7] [INFO] [1797435435.608679672] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [INFO] [1797435435.724718224] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[component_container_isolated-8] [INFO] [1797435435.724795560] [lifecycle_manager_navigation]: Activating docking_server
+[component_container_isolated-8] [INFO] [1797435435.725398711] [docking_server]: Activating docking_server
+[component_container_isolated-8] [INFO] [1797435435.756910731] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435435.874704142] [lifecycle_manager_navigation]: Server docking_server connected with bond.
+[component_container_isolated-8] [INFO] [1797435435.874789538] [lifecycle_manager_navigation]: Managed nodes are active
+[component_container_isolated-8] [INFO] [1797435435.874824121] [lifecycle_manager_navigation]: Creating bond timer...
+[loopback_simulator-7] [INFO] [1797435436.108011427] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435436.608504109] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435437.108221178] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435437.608266987] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435438.108286204] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435438.608051546] [loopback_simulator]: Received initial pose!
+[loopback_simulator-7] [INFO] [1797435443.107201691] [loopback_simulator]: Received initial pose!
+[component_container_isolated-8] [WARN] [1797435445.521046585] [planner_server]: No planners specified in action call. Server will use only plugin GridBased  in server. This warning will appear once.
+[component_container_isolated-8] [INFO] [1797435445.537605160] [bt_navigator]: Begin navigating from current location (-4.70, -3.10) to (0.50, -3.25)
+[component_container_isolated-8] [INFO] [1797435445.559259360] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-8] [WARN] [1797435445.559341584] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[component_container_isolated-8] [WARN] [1797435445.559367422] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[component_container_isolated-8] [INFO] [1797435446.626436273] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435447.626417329] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435448.693091767] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435449.693101972] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435450.693128878] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435451.759768960] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435452.759766438] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435453.759750505] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435454.826410220] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435455.826420050] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435456.893109020] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435457.893094224] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435458.893105303] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435459.959795746] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435460.959783433] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435462.026430261] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435463.026413732] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435464.026421775] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435465.093098479] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435465.093587915] [controller_server]: Reached the goal!
+[component_container_isolated-8] [INFO] [1797435465.130049015] [bt_navigator]: Goal succeeded
+[component_container_isolated-8] [INFO] [1797435466.168027440] [bt_navigator]: Begin navigating from current location (0.34, -3.19) to (4.65, -2.90)
+[component_container_isolated-8] [INFO] [1797435466.189070246] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-8] [INFO] [1797435467.255953402] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435468.255978760] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435469.322662403] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435470.322631054] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435471.389304726] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435472.389411612] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435473.389300971] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435474.455956288] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435475.455958519] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435476.522644755] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435477.522633453] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435478.522631960] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435479.589502285] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435480.589298639] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435481.590213215] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435482.658414270] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435483.655976619] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435484.322704428] [controller_server]: Reached the goal!
+[component_container_isolated-8] [INFO] [1797435484.348569390] [bt_navigator]: Goal succeeded
+[component_container_isolated-8] [INFO] [1797435484.375447175] [bt_navigator]: Begin navigating from current location (4.48, -2.89) to (-3.60, -1.00)
+[component_container_isolated-8] [INFO] [1797435484.396758340] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-8] [INFO] [1797435485.463754775] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435486.463804511] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435487.530421618] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435488.530411074] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435489.597094879] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435490.597109142] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435491.597092634] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435492.663822610] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435493.663919411] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435494.664728777] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435495.730447017] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435496.730400140] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435497.797086632] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435498.799472164] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435499.797094374] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435500.864855658] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435501.863895045] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435502.864186638] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435503.930422922] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435504.930406478] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435505.930421884] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435506.997082536] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435507.997136822] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435509.063798033] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435510.063765082] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435511.130432635] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435512.131011011] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435513.130407493] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435514.197094248] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435515.197089589] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435516.197091352] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435517.264301517] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435517.397141114] [controller_server]: Reached the goal!
+[component_container_isolated-8] [INFO] [1797435517.425778821] [bt_navigator]: Goal succeeded
+[component_container_isolated-8] [WARN] [1797435517.432456887] [planner_server]:  plugin failed to plan from (-3.49, -1.13) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435517.432523044] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435517.436693204] [bt_navigator]: Begin navigating from current location (-3.49, -1.13) to (-4.60, 2.80)
+[component_container_isolated-8] [WARN] [1797435517.439013777] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.13) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435517.439092706] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435517.457574639] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435517.464654531] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435517.477592013] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435517.477654932] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435517.490327357] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435517.608694201] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.13) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435517.608794286] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435517.627312770] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-8] [INFO] [1797435517.634175076] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435517.635757822] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435517.641523188] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435517.646388002] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435517.646461819] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435517.654013803] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435517.654082276] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435517.659421815] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435517.668805386] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435518.605828492] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.13) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435518.605917015] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435518.617342872] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435518.622121305] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435518.634641545] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435518.634698476] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435518.646647271] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435519.574531397] [planner_server]: GridBased plugin failed to plan from (0.00, 0.00) to (-4.60, 2.80): "Costmap timed out waiting for update"
+[component_container_isolated-8] [WARN] [1797435519.574635812] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435519.588006599] [behavior_server]: Running spin
+[component_container_isolated-8] [INFO] [1797435519.588123366] [behavior_server]: Turning 1.57 for spin behavior.
+[component_container_isolated-8] [INFO] [1797435521.388410006] [behavior_server]: spin completed successfully
+[component_container_isolated-8] [WARN] [1797435521.410268605] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.13) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435521.410382303] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435521.427213100] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435521.433310831] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435521.445915021] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435521.445970087] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435521.457737928] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435521.607207932] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.13) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435521.607282721] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435521.627672110] [behavior_server]: Running wait
+[component_container_isolated-8] [INFO] [1797435526.628390848] [behavior_server]: wait completed successfully
+[component_container_isolated-8] [WARN] [1797435526.649891124] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.13) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435526.649985716] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435526.667327165] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [WARN] [1797435526.673686138] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to global_costmap/clear_entirely_global_costmap.
+[component_container_isolated-8] [INFO] [1797435526.674353697] [behavior_server]: Running backup
+[component_container_isolated-8] [INFO] [1797435526.676236875] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435526.690492902] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435526.690568479] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435526.705344278] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [INFO] [1797435528.774708795] [behavior_server]: backup completed successfully
+[component_container_isolated-8] [WARN] [1797435528.789388415] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435528.789468568] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435528.807342501] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435528.814012893] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435528.826011917] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435528.826070638] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435528.838639303] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435529.607890785] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435529.608001576] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435529.627308548] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-8] [INFO] [1797435529.633118266] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435529.634956117] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435529.640950726] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435529.645043577] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435529.645124157] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435529.653312865] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435529.653388257] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435529.657645101] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435529.668905694] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435530.605427712] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435530.605501966] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435530.617259784] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435530.623257657] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435530.635330828] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435530.635406911] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435530.648187483] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435531.607588290] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435531.607674371] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435531.627793281] [behavior_server]: Running spin
+[component_container_isolated-8] [INFO] [1797435531.627915319] [behavior_server]: Turning 1.57 for spin behavior.
+[component_container_isolated-8] [INFO] [1797435533.428217698] [behavior_server]: spin completed successfully
+[component_container_isolated-8] [WARN] [1797435533.449971265] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435533.450048655] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435533.467436059] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [WARN] [1797435533.472418912] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to global_costmap/clear_entirely_global_costmap.
+[component_container_isolated-8] [INFO] [1797435533.475204400] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [WARN] [1797435533.477015898] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [ERROR] [1797435533.477251319] [bt_navigator]: Goal failed
+[component_container_isolated-8] [INFO] [1797435533.481127521] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-8] [INFO] [1797435533.486638958] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435533.489304297] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435533.489382604] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435533.491766133] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435533.497230520] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435533.500252018] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435533.500321359] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435533.509918796] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435533.509992439] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435533.512589234] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435533.522367547] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435533.604291521] [planner_server]:  plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435533.604391365] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435533.608431194] [bt_navigator]: Begin navigating from current location (-3.79, -1.08) to (-4.60, 2.80)
+[component_container_isolated-8] [WARN] [1797435533.610876129] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435533.610956880] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435533.628968764] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435533.635771017] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435533.648058210] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435533.648114780] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435533.660151201] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435534.600818842] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435534.600900033] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435534.618944340] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-8] [INFO] [1797435534.624293389] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435534.626249240] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435534.633089077] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435534.636969511] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435534.637015772] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435534.644903436] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435534.644953919] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435534.648663300] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435534.656968819] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435535.607282716] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435535.607367460] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435535.618981447] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435535.624434445] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435535.636217141] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435535.636293912] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435535.648960627] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435536.608133515] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435536.608220769] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435536.619125339] [behavior_server]: Running spin
+[component_container_isolated-8] [INFO] [1797435536.619220276] [behavior_server]: Turning 1.57 for spin behavior.
+[component_container_isolated-8] [INFO] [1797435538.419542853] [behavior_server]: spin completed successfully
+[component_container_isolated-8] [WARN] [1797435538.440598670] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435538.440660628] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435538.458938750] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435538.464028734] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435538.476832741] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435538.476898769] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435538.489695210] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435538.608298345] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435538.608399431] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435538.619108791] [behavior_server]: Running wait
+[component_container_isolated-8] [INFO] [1797435543.719298042] [behavior_server]: wait completed successfully
+[component_container_isolated-8] [WARN] [1797435543.740273819] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435543.740324739] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435543.758945867] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435543.764016935] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435543.776311703] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435543.776401275] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435543.788571085] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435544.608423954] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.08) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435544.608518503] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435544.619210673] [behavior_server]: Running backup
+[component_container_isolated-8] [INFO] [1797435546.719541031] [behavior_server]: backup completed successfully
+[component_container_isolated-8] [WARN] [1797435546.741214023] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435546.741299225] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435546.758973761] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435546.764875773] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435546.777747612] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435546.777789072] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435546.789962614] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435547.609592723] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435547.609689744] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435547.629171928] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-8] [INFO] [1797435547.638276907] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435547.641497235] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435547.651009938] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435547.653038514] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435547.653106239] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435547.665940406] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435547.666029059] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435547.675116849] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435547.680903263] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435548.601448720] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435548.601517962] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435548.619031657] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435548.625707016] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435548.637653405] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435548.637710889] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435548.649491776] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435549.577596844] [planner_server]: GridBased plugin failed to plan from (0.00, 0.00) to (-4.60, 2.80): "Costmap timed out waiting for update"
+[component_container_isolated-8] [WARN] [1797435549.577696788] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435549.589234385] [behavior_server]: Running spin
+[component_container_isolated-8] [INFO] [1797435549.589322958] [behavior_server]: Turning 1.57 for spin behavior.
+[component_container_isolated-8] [INFO] [1797435551.389525660] [behavior_server]: spin completed successfully
+[component_container_isolated-8] [WARN] [1797435551.411991095] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435551.412080292] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435551.429049804] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435551.435458002] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435551.448722753] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435551.448784254] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435551.464906231] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435551.611712355] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435551.611811292] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [WARN] [1797435551.638686665] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [ERROR] [1797435551.639086722] [bt_navigator]: Goal failed
+[component_container_isolated-8] [INFO] [1797435551.645598419] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-8] [INFO] [1797435551.652406130] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435551.658292316] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435551.665585025] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435551.665643971] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435551.665905855] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [WARN] [1797435551.679402881] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [INFO] [1797435551.685595862] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435551.685657004] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435551.699401580] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435552.611097302] [planner_server]:  plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435552.611201241] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435552.617199303] [bt_navigator]: Begin navigating from current location (-3.49, -1.07) to (-4.60, 2.80)
+[component_container_isolated-8] [WARN] [1797435552.620576386] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435552.620664509] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435552.637967474] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435552.643951588] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435552.661010044] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435552.661531375] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435552.676635129] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435553.610555299] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435553.610646205] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435553.628426303] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-8] [INFO] [1797435553.634451930] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435553.637615951] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435553.643045345] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435553.646615866] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435553.646683269] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435553.654929192] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435553.654988035] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435553.658619070] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435553.670719992] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435554.575787801] [planner_server]: GridBased plugin failed to plan from (0.00, 0.00) to (-4.60, 2.80): "Costmap timed out waiting for update"
+[component_container_isolated-8] [WARN] [1797435554.575926346] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435554.587911749] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435554.596094117] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435554.609219931] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435554.609292393] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435554.611586684] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435554.611668992] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [WARN] [1797435554.626568557] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [INFO] [1797435554.628399545] [behavior_server]: Running spin
+[component_container_isolated-8] [INFO] [1797435554.628534251] [behavior_server]: Turning 1.57 for spin behavior.
+[component_container_isolated-8] [INFO] [1797435556.428803385] [behavior_server]: spin completed successfully
+[component_container_isolated-8] [WARN] [1797435556.449841853] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435556.449920076] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435556.467792734] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435556.476754773] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435556.489574137] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435556.489628767] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435556.502801993] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435556.601560583] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435556.601650506] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435556.618382201] [behavior_server]: Running wait
+[component_container_isolated-8] [INFO] [1797435561.618601875] [behavior_server]: wait completed successfully
+[component_container_isolated-8] [WARN] [1797435561.640173647] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435561.640258770] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435561.657769077] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435561.663791526] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435561.676774715] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435561.676850297] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435561.689691017] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435562.608130162] [planner_server]: GridBased plugin failed to plan from (-3.49, -1.07) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435562.608210456] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435562.628243251] [behavior_server]: Running backup
+[component_container_isolated-8] [INFO] [1797435564.728665476] [behavior_server]: backup completed successfully
+[component_container_isolated-8] [WARN] [1797435564.750186939] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.16) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435564.750269627] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435564.768108127] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435564.774896420] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435564.790746142] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435564.790799242] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435564.804915609] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435565.601064286] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.17) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435565.601152458] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435565.618762839] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[component_container_isolated-8] [INFO] [1797435565.624378508] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435565.626299511] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435565.634584011] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435565.638023826] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435565.638075613] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [INFO] [1797435565.646945502] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435565.647007048] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435565.650267627] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435565.659684647] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435566.615354398] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.17) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435566.615651750] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435566.627856174] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435566.635430716] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435566.650418922] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435566.650479174] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435566.666738916] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435567.571290242] [planner_server]: GridBased plugin failed to plan from (0.00, 0.00) to (-4.60, 2.80): "Costmap timed out waiting for update"
+[component_container_isolated-8] [WARN] [1797435567.571441216] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435567.588954629] [behavior_server]: Running spin
+[component_container_isolated-8] [INFO] [1797435567.589083500] [behavior_server]: Turning 1.57 for spin behavior.
+[component_container_isolated-8] [INFO] [1797435569.389435562] [behavior_server]: spin completed successfully
+[component_container_isolated-8] [WARN] [1797435569.409931907] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.17) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435569.410019823] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [INFO] [1797435569.427855712] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[component_container_isolated-8] [INFO] [1797435569.434649534] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_costmap_filter_info" topic for filter info...
+[component_container_isolated-8] [INFO] [1797435569.446747611] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /keepout_costmap_filter_info topic.
+[component_container_isolated-8] [INFO] [1797435569.446803525] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[component_container_isolated-8] [WARN] [1797435569.459057597] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[component_container_isolated-8] [WARN] [1797435569.608651572] [planner_server]: GridBased plugin failed to plan from (-3.79, -1.17) to (-4.60, 2.80): "Failed to create plan with tolerance of: 0.250000"
+[component_container_isolated-8] [WARN] [1797435569.608737059] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [WARN] [1797435569.637447091] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[component_container_isolated-8] [ERROR] [1797435569.637664936] [bt_navigator]: Goal failed
+[component_container_isolated-8] [INFO] [1797435569.654210224] [bt_navigator]: Begin navigating from current location (-3.79, -1.17) to (-4.70, -3.10)
+[component_container_isolated-8] [INFO] [1797435569.674973837] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-8] [INFO] [1797435570.742189945] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435571.742174283] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435572.808825269] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435573.808804479] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435574.808840586] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435575.875564336] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435576.875470245] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435577.875478141] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435578.942158536] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435579.942172962] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435580.942133635] [controller_server]: Passing new path to controller.
+[component_container_isolated-8] [INFO] [1797435581.008892961] [controller_server]: Reached the goal!
+[component_container_isolated-8] [INFO] [1797435581.034593523] [bt_navigator]: Goal succeeded
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [component_container_isolated-8]: sending signal 'SIGINT' to process[component_container_isolated-8]
+[ERROR] [loopback_simulator-7]: process has died [pid 24619, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_loopback_sim/loopback_simulator --ros-args -r __node:=loopback_simulator --params-file /tmp/njnu_nav2_navfn_dijkstra_dwb_24427_params.yaml --params-file ${TMPDIR}/launch_params_tlf3h272'].
+[INFO] [robot_state_publisher-4]: process has finished cleanly [pid 24603]
+[INFO] [costmap_filter_info_server-2]: process has finished cleanly [pid 24599]
+[INFO] [map_server-5]: process has finished cleanly [pid 24606]
+[INFO] [lifecycle_manager-6]: process has finished cleanly [pid 24607]
+[INFO] [map_server-1]: process has finished cleanly [pid 24598]
+[INFO] [lifecycle_manager-3]: process has finished cleanly [pid 24602]
+[lifecycle_manager-6] [INFO] [1797435582.073412771] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-6] [INFO] [1797435582.073721773] [lifecycle_manager_map_server]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_map_server)
+[lifecycle_manager-6] [INFO] [1797435582.073789962] [lifecycle_manager_map_server]: Terminating bond timer...
+[component_container_isolated-8] [INFO] [1797435582.073458209] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_isolated-8] [INFO] [1797435582.073559129] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[component_container_isolated-8] [INFO] [1797435582.073708371] [controller_server]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.073786711] [local_costmap.local_costmap]: Deactivating
+[map_server-5] [INFO] [1797435582.073475261] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-5] [INFO] [1797435582.073612767] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-5] [INFO] [1797435582.073710912] [map_server]: Deactivating
+[map_server-5] [INFO] [1797435582.073733994] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[lifecycle_manager-3] [INFO] [1797435582.073755992] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-3] [INFO] [1797435582.073891724] [lifecycle_manager_keepout]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_keepout)
+[lifecycle_manager-3] [INFO] [1797435582.073953474] [lifecycle_manager_keepout]: Terminating bond timer...
+[lifecycle_manager-3] [INFO] [1797435582.107452355] [lifecycle_manager_keepout]: Destroying lifecycle_manager_keepout
+[map_server-1] [INFO] [1797435582.073893022] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-1] [INFO] [1797435582.074035474] [keepout_filter_mask_server]: Running Nav2 LifecycleNode rcl preshutdown (keepout_filter_mask_server)
+[map_server-1] [INFO] [1797435582.074130819] [keepout_filter_mask_server]: Deactivating
+[map_server-1] [INFO] [1797435582.074151012] [keepout_filter_mask_server]: Destroying bond (keepout_filter_mask_server) to lifecycle manager.
+[map_server-1] [INFO] [1797435582.084596883] [keepout_filter_mask_server]: Cleaning up
+[map_server-1] [INFO] [1797435582.084647366] [keepout_filter_mask_server]: Destroying bond (keepout_filter_mask_server) to lifecycle manager.
+[map_server-1] [INFO] [1797435582.098959833] [keepout_filter_mask_server]: Destroying
+[loopback_simulator-7] Traceback (most recent call last):
+[loopback_simulator-7]   File "/opt/ros/jazzy/lib/nav2_loopback_sim/loopback_simulator", line 33, in <module>
+[loopback_simulator-7]     sys.exit(load_entry_point('nav2-loopback-sim==1.0.0', 'console_scripts', 'loopback_simulator')())
+[loopback_simulator-7]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[loopback_simulator-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/nav2_loopback_sim/loopback_simulator.py", line 401, in main
+[loopback_simulator-7]     rclpy.spin(loopback_simulator)
+[loopback_simulator-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[loopback_simulator-7]     executor.spin_once()
+[loopback_simulator-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[loopback_simulator-7]     self._spin_once_impl(timeout_sec)
+[loopback_simulator-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[loopback_simulator-7]     handler, entity, node = self.wait_for_ready_callbacks(
+[loopback_simulator-7]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[loopback_simulator-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[loopback_simulator-7]     return next(self._cb_iter)
+[loopback_simulator-7]            ^^^^^^^^^^^^^^^^^^^
+[loopback_simulator-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 786, in _wait_for_ready_callbacks
+[loopback_simulator-7]     waitable.add_to_wait_set(wait_set)
+[loopback_simulator-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/event_handler.py", line 124, in add_to_wait_set
+[loopback_simulator-7]     with self.__event:
+[loopback_simulator-7] KeyboardInterrupt
+[robot_state_publisher-4] [INFO] [1797435582.073998521] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[costmap_filter_info_server-2] [INFO] [1797435582.074061216] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[costmap_filter_info_server-2] [INFO] [1797435582.074159929] [keepout_costmap_filter_info_server]: Running Nav2 LifecycleNode rcl preshutdown (keepout_costmap_filter_info_server)
+[costmap_filter_info_server-2] [INFO] [1797435582.074260425] [keepout_costmap_filter_info_server]: Deactivating
+[costmap_filter_info_server-2] [INFO] [1797435582.074282459] [keepout_costmap_filter_info_server]: Destroying bond (keepout_costmap_filter_info_server) to lifecycle manager.
+[costmap_filter_info_server-2] [INFO] [1797435582.084765337] [keepout_costmap_filter_info_server]: Cleaning up
+[costmap_filter_info_server-2] [INFO] [1797435582.084803511] [keepout_costmap_filter_info_server]: Destroying bond (keepout_costmap_filter_info_server) to lifecycle manager.
+[costmap_filter_info_server-2] [INFO] [1797435582.089352065] [keepout_costmap_filter_info_server]: Destroying
+[map_server-5] [INFO] [1797435582.084190256] [map_server]: Cleaning up
+[map_server-5] [INFO] [1797435582.084252256] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[map_server-5] [INFO] [1797435582.092577925] [map_server]: Destroying
+[lifecycle_manager-6] [INFO] [1797435582.097901541] [lifecycle_manager_map_server]: Destroying lifecycle_manager_map_server
+[component_container_isolated-8] [INFO] [1797435582.111449314] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.121990298] [controller_server]: Cleaning up
+[component_container_isolated-8] [INFO] [1797435582.123790042] [local_costmap.local_costmap]: Cleaning up
+[component_container_isolated-8] [INFO] [1797435582.275242227] [lifecycle_manager_navigation]: Have not received a heartbeat from controller_server.
+[component_container_isolated-8] [ERROR] [1797435582.275307643] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER controller_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[component_container_isolated-8] [INFO] [1797435582.275455035] [lifecycle_manager_navigation]: Terminating bond timer...
+[component_container_isolated-8] [INFO] [1797435582.275485349] [lifecycle_manager_navigation]: Resetting managed nodes...
+[component_container_isolated-8] [INFO] [1797435582.275498448] [lifecycle_manager_navigation]: Deactivating docking_server
+[component_container_isolated-8] [INFO] [1797435582.275987134] [docking_server]: Deactivating docking_server
+[component_container_isolated-8] [INFO] [1797435582.316445284] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.346137900] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.346193464] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[component_container_isolated-8] [INFO] [1797435582.346241233] [smoother_server]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.346268145] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.356731478] [smoother_server]: Cleaning up
+[component_container_isolated-8] [INFO] [1797435582.385073916] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.385118966] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[component_container_isolated-8] [INFO] [1797435582.385155427] [planner_server]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.385210776] [global_costmap.global_costmap]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.431543533] [lifecycle_manager_navigation]: Deactivating waypoint_follower
+[component_container_isolated-8] [INFO] [1797435582.431983583] [waypoint_follower]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.432079812] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.547545300] [lifecycle_manager_navigation]: Deactivating bt_navigator
+[component_container_isolated-8] [INFO] [1797435582.547949140] [bt_navigator]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.548001944] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.594158075] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[component_container_isolated-8] [INFO] [1797435582.594228660] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.604629274] [planner_server]: Cleaning up
+[component_container_isolated-8] [INFO] [1797435582.635603769] [global_costmap.global_costmap]: Cleaning up
+[component_container_isolated-8] [INFO] [1797435582.649719568] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[component_container_isolated-8] [INFO] [1797435582.649986790] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[component_container_isolated-8] [INFO] [1797435582.668907069] [lifecycle_manager_navigation]: Deactivating collision_monitor
+[component_container_isolated-8] [INFO] [1797435582.669515359] [collision_monitor]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.669568123] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.712547794] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.712580961] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[component_container_isolated-8] [INFO] [1797435582.712598814] [route_server]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.712622234] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.722895451] [route_server]: Cleaning up
+[component_container_isolated-8] [INFO] [1797435582.761323189] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[component_container_isolated-8] [INFO] [1797435582.761400902] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[component_container_isolated-8] [INFO] [1797435582.761445622] [behavior_server]: Deactivating
+[component_container_isolated-8] [INFO] [1797435582.761529255] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[ERROR] [component_container_isolated-8]: process has died [pid 24623, exit code -11, cmd '/opt/ros/jazzy/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file ${TMPDIR}/launch_params_ivv6wmk3 --params-file ${TMPDIR}/launch_params_kumazcry -r /tf:=tf -r /tf_static:=tf_static'].

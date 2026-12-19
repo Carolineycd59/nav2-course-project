@@ -1,0 +1,13 @@
+[INFO] [1797435531.193347926] [slam_toolbox]: Node using stack size 40000000
+[INFO] [1797435531.298307320] [slam_toolbox]: Configuring
+[INFO] [1797435531.339034023] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [1797435531.339261778] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [1797435531.363193693] [slam_toolbox]: Activating
+[WARN] [1797435532.873170643] [slam_toolbox]: maximum laser range setting (18.0 m) exceeds the capabilities of the used Lidar (12.0 m)
+Registering sensor: [Custom Described Lidar]
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261216 23:40:13.311185 27154 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 16.  Bounding to maximum number available.
+W20261216 23:40:13.699687 27154 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 16.  Bounding to maximum number available.
+W20261216 23:40:14.093518 27154 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 16.  Bounding to maximum number available.
+[INFO] [1797435625.101624935] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+Unregistering sensor: Custom Described Lidar

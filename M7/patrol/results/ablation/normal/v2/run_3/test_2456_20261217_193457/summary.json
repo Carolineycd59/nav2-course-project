@@ -1,0 +1,23 @@
+{
+  "profile_code": "TEST2456",
+  "started_at": 1797507301.5495853,
+  "finished_at": 1797507413.388561,
+  "goal_count": 4,
+  "assigned_goal_count": 4,
+  "attempt_count": 4,
+  "success_count": 4,
+  "success_rate": 1.0,
+  "navigation_time_sec": 110.791617,
+  "task_time_sec": 111.838968,
+  "planned_route_length_m": 29.511564,
+  "replans": 0,
+  "recoveries": 0,
+  "recovery_events": 0,
+  "skipped": 0,
+  "aborted": false,
+  "returned_home": true,
+  "home_status": "SUCCEEDED",
+  "mission_status": "SUCCEEDED",
+  "student_metric_name": "route_chord_length_m",
+  "student_metric_value": 25.0125
+}

@@ -1,0 +1,3 @@
+﻿scene,method,n,goals,assigned,full,home,canceled,failed,retries,skipped,recovery_events,progress_failures,success_rate,success_rate_sd,navigation_time_sec,navigation_time_sec_sd,task_time_sec,task_time_sec_sd,path_length_m,path_length_m_sd,planned_m,planned_m_sd,cost_builder_s,cost_builder_s_sd
+normal,v2,3,12,12,3,3,0,0,0,0,0,0,1.0,0.0,114.420058,0.135923,114.497018,0.154187,30.508266,0.005367,31.562661,0.0,0.317422,0.058676
+normal,v3,3,12,12,3,3,0,0,0,0,0,0,1.0,0.0,122.756822,3.922574,122.85769,3.915584,30.636699,0.065025,31.498157,0.0,0.269662,0.04788

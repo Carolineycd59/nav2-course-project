@@ -1,0 +1,6 @@
+torch==2.6.0
+torchrl==0.7.2
+tensordict==0.7.2
+einops==0.8.2
+numpy==1.26.4
+matplotlib>=3.6,<3.9

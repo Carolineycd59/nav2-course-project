@@ -1,0 +1,5 @@
+# Used only by the pure-Python validation tools. ROS runtime dependencies are
+# supplied by the frozen Ubuntu 24.04 / ROS 2 Jazzy course environment.
+PyYAML>=6.0
+Pillow>=10.0
+numpy>=1.26

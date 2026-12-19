@@ -1,0 +1,30 @@
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+jazzy 42
+/opt/ros/jazzy/bin/ros2
+ros-jazzy-nav2-amcl	1.3.14-1noble.20261105.140844
+ros-jazzy-navigation2	1.3.14-1noble.20261109.092756
+ros-jazzy-slam-toolbox	2.8.5-1noble.20261105.115130
+njnu_nav2_course_project baseline_single_goal
+njnu_nav2_course_project controller_probe
+njnu_nav2_course_project patrol_manager
+njnu_nav2_course_project planner_probe
+njnu_nav2_course_project synthetic_slam_publisher
+njnu_nav2_course_project system_snapshot
+a77de28d36353554f1b4ef683d9c9de9a6bcaec9806be810df7d91ed6262d3f0  ./profiles/example_student_profile.yaml
+be1bb1e87a50cb4c5f0f5be083e2b3a5a96567f7018b32c7191ecd34826a72cb  ./config/waypoint_catalog.yaml
+0c7c0528d0e26b3c8163004da5154b1d4246c38498f50df6a117cd69e5e84c7a  ./maps/course_map.pgm
+f90032a7ada274dd0c865fda1b10f998c6f72b1827ff979c5e68c4e02db0c28a  ./maps/course_map.yaml
+03223de14207955e9a6a7d3c02d719704a9e5639b2674875612014b173eb1529  ./maps/keepout/keepout_01.pgm
+52c99101c9e1b50fd4c4d561914dd3b887d78de3d1fb07a2c92ab75af25ff226  ./maps/keepout/keepout_01.yaml

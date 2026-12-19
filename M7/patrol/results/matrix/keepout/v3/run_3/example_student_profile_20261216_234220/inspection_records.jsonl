@@ -1,0 +1,3 @@
+{"waypoint": "P5", "task": "wait", "timestamp": 1797435764.5107772, "status": "OK", "wait_sec": 1.0}
+{"waypoint": "P4", "task": "temperature", "timestamp": 1797435783.8382778, "status": "OK", "temperature_c": 27.38}
+{"waypoint": "P6", "task": "visual_check", "timestamp": 1797435816.9772084, "status": "OK", "anomaly_score": 0.757}

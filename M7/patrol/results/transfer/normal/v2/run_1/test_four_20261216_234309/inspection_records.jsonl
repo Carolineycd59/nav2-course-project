@@ -1,0 +1,4 @@
+{"waypoint": "P1", "task": "temperature", "timestamp": 1797435817.5924306, "status": "OK", "temperature_c": 25.41}
+{"waypoint": "P2", "task": "visual_check", "timestamp": 1797435832.4650643, "status": "ALERT", "anomaly_score": 0.845}
+{"waypoint": "P3", "task": "id_scan", "timestamp": 1797435852.2648752, "status": "OK", "asset_id": "EQ-5406"}
+{"waypoint": "P4", "task": "temperature", "timestamp": 1797435875.0427797, "status": "ALERT", "temperature_c": 29.11}
